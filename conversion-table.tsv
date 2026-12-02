@@ -1,0 +1,6 @@
+Name	Character Entity Reference	Target
+MUSIC FLAT SIGN	&#x266D;	♭
+MUSIC SHARP SIGN	&#x266F;	♯
+MUSICAL SYMBOL DOUBLE SHARP	&#x1D12A;	[![double sharp](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/DoubleSharp.svg/20px-DoubleSharp.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)](https://en.wikipedia.org/wiki/File:DoubleSharp.svg "double sharp")
+MUSICAL SYMBOL DOUBLE FLAT	&#x1D12B;	[![double flat](https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Doubleflat.svg/20px-Doubleflat.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)](https://en.wikipedia.org/wiki/File:Doubleflat.svg "double flat")
+MUSICAL SYMBOL TRIPLE SHARP	&#x266F;&#x1D12A;	[![triple sharp](https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/TripleSharp.svg/20px-TripleSharp.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)](https://en.wikipedia.org/wiki/File:TripleSharp.svg "triple sharp")
